@@ -1,0 +1,14 @@
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/bin/Debug/net9.0/Parcial1 - Polimorfismo
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/bin/Debug/net9.0/Parcial1 - Polimorfismo.deps.json
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/bin/Debug/net9.0/Parcial1 - Polimorfismo.runtimeconfig.json
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/bin/Debug/net9.0/Parcial1 - Polimorfismo.dll
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/bin/Debug/net9.0/Parcial1 - Polimorfismo.pdb
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/Parcial1 - Polimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/Parcial1 - Polimorfismo.AssemblyInfoInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/Parcial1 - Polimorfismo.AssemblyInfo.cs
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/Parcial1 - Polimorfismo.csproj.CoreCompileInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/Parcial1 - Polimorfismo.dll
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/refint/Parcial1 - Polimorfismo.dll
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/Parcial1 - Polimorfismo.pdb
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/Parcial1 - Polimorfismo.genruntimeconfig.cache
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - Polimorfismo/obj/Debug/net9.0/ref/Parcial1 - Polimorfismo.dll

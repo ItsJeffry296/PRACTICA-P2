@@ -1,0 +1,14 @@
+/Users/jeffry/Documents/PRACTICA C#/practicauno/bin/Debug/net9.0/practicauno
+/Users/jeffry/Documents/PRACTICA C#/practicauno/bin/Debug/net9.0/practicauno.deps.json
+/Users/jeffry/Documents/PRACTICA C#/practicauno/bin/Debug/net9.0/practicauno.runtimeconfig.json
+/Users/jeffry/Documents/PRACTICA C#/practicauno/bin/Debug/net9.0/practicauno.dll
+/Users/jeffry/Documents/PRACTICA C#/practicauno/bin/Debug/net9.0/practicauno.pdb
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/practicauno.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/practicauno.AssemblyInfoInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/practicauno.AssemblyInfo.cs
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/practicauno.csproj.CoreCompileInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/practicauno.dll
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/refint/practicauno.dll
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/practicauno.pdb
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/practicauno.genruntimeconfig.cache
+/Users/jeffry/Documents/PRACTICA C#/practicauno/obj/Debug/net9.0/ref/practicauno.dll

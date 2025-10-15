@@ -1,0 +1,14 @@
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/bin/Debug/net9.0/Parcial1 - herencia
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/bin/Debug/net9.0/Parcial1 - herencia.deps.json
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/bin/Debug/net9.0/Parcial1 - herencia.runtimeconfig.json
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/bin/Debug/net9.0/Parcial1 - herencia.dll
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/bin/Debug/net9.0/Parcial1 - herencia.pdb
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/Parcial1 - herencia.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/Parcial1 - herencia.AssemblyInfoInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/Parcial1 - herencia.AssemblyInfo.cs
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/Parcial1 - herencia.csproj.CoreCompileInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/Parcial1 - herencia.dll
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/refint/Parcial1 - herencia.dll
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/Parcial1 - herencia.pdb
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/Parcial1 - herencia.genruntimeconfig.cache
+/Users/jeffry/Documents/PRACTICA C#/Parcial1 - herencia/obj/Debug/net9.0/ref/Parcial1 - herencia.dll

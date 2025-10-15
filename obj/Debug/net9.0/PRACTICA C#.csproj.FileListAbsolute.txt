@@ -1,0 +1,4 @@
+/Users/jeffry/Documents/PRACTICA C#/obj/Debug/net9.0/PRACTICA C#.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeffry/Documents/PRACTICA C#/obj/Debug/net9.0/PRACTICA C#.AssemblyInfoInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/obj/Debug/net9.0/PRACTICA C#.AssemblyInfo.cs
+/Users/jeffry/Documents/PRACTICA C#/obj/Debug/net9.0/PRACTICA C#.csproj.CoreCompileInputs.cache

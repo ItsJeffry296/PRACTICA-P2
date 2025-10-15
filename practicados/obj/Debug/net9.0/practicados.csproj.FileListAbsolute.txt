@@ -1,0 +1,14 @@
+/Users/jeffry/Documents/PRACTICA C#/practicados/bin/Debug/net9.0/practicados
+/Users/jeffry/Documents/PRACTICA C#/practicados/bin/Debug/net9.0/practicados.deps.json
+/Users/jeffry/Documents/PRACTICA C#/practicados/bin/Debug/net9.0/practicados.runtimeconfig.json
+/Users/jeffry/Documents/PRACTICA C#/practicados/bin/Debug/net9.0/practicados.dll
+/Users/jeffry/Documents/PRACTICA C#/practicados/bin/Debug/net9.0/practicados.pdb
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/practicados.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/practicados.AssemblyInfoInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/practicados.AssemblyInfo.cs
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/practicados.csproj.CoreCompileInputs.cache
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/practicados.dll
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/refint/practicados.dll
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/practicados.pdb
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/practicados.genruntimeconfig.cache
+/Users/jeffry/Documents/PRACTICA C#/practicados/obj/Debug/net9.0/ref/practicados.dll
